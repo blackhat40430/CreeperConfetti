@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:creeper_spawn_egg": 6
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 612,
+      "minecraft:time_since_rest": 739,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:walk_one_cm": 1629,
+      "minecraft:total_world_time": 760,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 13605,
+      "minecraft:play_time": 739,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 739
+    }
+  },
+  "DataVersion": 5023
+}

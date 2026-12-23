@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "creeper-confetti",
+	"version": "${version}",
+	"name": "Creeper Confetti",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/creeper-confetti/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"creeper.CreeperConfetti"
+		],
+		"client": [
+			"creeper.client.CreeperConfettiClient"
+		]
+	},
+	"mixins": [
+		"creeper-confetti.mixins.json",
+		{
+			"config": "creeper-confetti.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
